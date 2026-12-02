@@ -22,7 +22,7 @@
 ## 写电路板教程时，文件放哪
 
 所有内容都在：`02-可编辑内容/products/<产品ID>/`  
-（现有产品例如 `CX0001_ESP32_S31_Module_Lite_Board`。新产品先改 `02-可编辑内容/catalog/products.yml`，再建同名文件夹。）
+（现有产品例如 `CX0001_ESP32_S31_Module_Lite_Board`、`CX0002_WT0132S31_S1_Module_Lite_Board`。新产品先改 `02-可编辑内容/catalog/products.yml`，再建同名文件夹。）
 
 ### 1. 开源硬件资料（原理图 / PCB / 3D / BOM）
 

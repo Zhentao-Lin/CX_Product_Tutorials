@@ -6,3 +6,9 @@ products:
     summary: |
       ESP32-S31 精简板：Wi-Fi 6 + BLE 5.4 + USB-OTG / Serial-JTAG。
       ESP-IDF v6.1.0 示例 01～09 章教程维护在独立硬件仓，本站章节为**导读 + 外链索引**（正文以硬件仓为准）。
+  - id: CX0002_WT0132S31_S1_Module_Lite_Board
+    title: CX0002 WT0132S31-S1 Module Lite（精简开发板）
+    status: 连载中
+    summary: |
+      WT0132S31-S1（ESP32-S31）精简板：Wi-Fi 6 + BLE 5.4 + USB-OTG / Serial-JTAG。
+      ESP-IDF v6.1.0 示例 01～09 章教程维护在独立硬件仓，本站章节为**导读 + 外链索引**（正文以硬件仓为准）。
