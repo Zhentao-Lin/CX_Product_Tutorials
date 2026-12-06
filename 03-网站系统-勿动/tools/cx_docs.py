@@ -182,17 +182,14 @@ def write_root_index(products: list[dict]) -> None:
             "本站为 **总产品大纲**。\n\n请在左侧目录选择产品。\n",
             encoding="utf-8",
         )
-    home = HOME_MD.read_text(encoding="utf-8").strip()
+    home = HOME_MD.read_text(encoding="utf-8").strip() if HOME_MD.is_file() else ""
     lines = [
-        "<!-- 由 cx_docs.py 自动生成，请勿手改；请编辑 02-可编辑内容/catalog/ -->",
-        "",
-        "# CX 硬件产品教程",
-        "",
-        home,
-        "",
-        "## 产品列表",
+        "<!-- 由 cx_docs.py 自动生成，请勿手改；请编辑 02-可编辑内容/catalog/home.md 与 products.yml -->",
         "",
     ]
+    if home:
+        lines.extend(["# CX 硬件产品教程", "", home, ""])
+    lines.extend(["## 产品列表", ""])
     for p in products:
         title = (p.get("title") or p["id"]).strip()
         lines.append(f"- [{title}](products/{p['id']}/index)")
